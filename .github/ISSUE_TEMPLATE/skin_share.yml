@@ -1,0 +1,30 @@
+name: 유저 공유작 제출
+description: GS에서 만든 캐릭터 스킨을 유저 공유작에 등록 요청합니다.
+title: "[공유작] "
+body:
+  - type: input
+    id: character
+    attributes:
+      label: 캐릭터 이름
+      placeholder: 각성 다문천왕
+    validations:
+      required: true
+  - type: input
+    id: skin
+    attributes:
+      label: 공유작 이름
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 구성과 소개
+      placeholder: 초상화와 대기 모션을 포함합니다.
+  - type: upload
+    id: archive
+    attributes:
+      label: GS 제출용 ZIP
+      description: GS의 제출용 ZIP 저장으로 만든 파일을 첨부하세요.
+    validations:
+      required: true
+      accept: ".zip"
